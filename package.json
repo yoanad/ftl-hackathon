@@ -12,7 +12,7 @@
     "@testing-library/user-event": "^7.1.2",
     "bulma": "^0.8.2",
     "bulma-social": "^1.1.1",
-    "firebase": "^7.14.1",
+    "firebase": "^10.14.1",
     "sass": "^1.69.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
@@ -43,5 +43,17 @@
   },
   "devDependencies": {
     "@fortawesome/free-brands-svg-icons": "^5.13.0"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.7",
+    "decode-uri-component": "^0.5.1",
+    "nth-check": "^2.1.1",
+    "websocket-extensions": "^0.1.4",
+    "websocket-driver": "^0.8.3",
+    "postcss": "^8.5.35",
+    "serialize-javascript": "^6.0.2",
+    "@tootallnate/once": "^2.0.1",
+    "webpack-dev-middleware": "^5.3.4",
+    "underscore": "^1.13.8"
   }
 }
